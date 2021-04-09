@@ -14,6 +14,9 @@ The purpose of this is to document the various uses of JavaDiscord with a Get St
 > **Common Use-cases**
 > A short set of example use-cases for JavaDiscord in a variety of environments.
 
+> **Contributing**
+> A basic page detailing how to report bugs/issues with JavaDiscord or how to make suggestions.
+
 > **Basic Usage**
 > This page contains a very simple set of methods for creating webhooks and sending basic messages including markdown.
 
